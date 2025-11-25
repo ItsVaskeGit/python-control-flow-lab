@@ -162,6 +162,36 @@ def determine_season():
     # Your control flow logic goes here
     month = input("Enter a month(Jan-Dec): ")
     day = input("Enter a day(1-31): ")
+    if month == "Jan":
+        print(month + " " + day + " is in Winter")
+    elif month == "Feb":
+        print(month + " " + day + " is in Winter")
+    elif month == "Mar" and int(day) in range(1, 19):
+        print(month + " " + day + " is in Winter")
+    elif month == "Mar" and int(day) in range(20, 31):
+        print(month + " " + day + " is in Spring")
+    elif month == "May":
+        print(month + " " + day + " is in Spring")
+    elif month == "Jun" and int(day) in range(1, 20):
+        print(month + " " + day + " is in Spring")
+    elif month == "Jun" and int(day) in range(21, 30):
+        print(month + " " + day + " is in Summer")
+    elif month == "Jul":
+        print(month + " " + day + " is in Summer")
+    elif month == "Aug":
+        print(month + " " + day + " is in Summer")
+    elif month == "Sep" and int(day) in range(1, 20):
+        print(month + " " + day + " is in Summer")
+    elif month == "Oct":
+        print(month + " " + day + " is in Fall")
+    elif month == "Nov":
+        print(month + " " + day + " is in Fall")
+    elif month == "Dec" and int(day) in range(1, 19):
+        print(month + " " + day + " is in Fall")
+    elif month == "Dec" and int(day) in range(20, 31):
+        print(month + " " + day + " is in Winter")
+    else:
+        print("Wat?")
 
 
 # Call the function
